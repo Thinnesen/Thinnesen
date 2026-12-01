@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 55 1200 195" width="1200" height="195" role="img" aria-label="Timeline: 2017 Aarhus Tech, 2018 Exsitec, 2023 InCommodities, now full-stack ownership">
+  <defs>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="1070" y2="0">
+      <stop offset="0" stop-color="#4f6a91"/>
+      <stop offset="1" stop-color="#7ee787"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+      .yr { fill: #7aa2d6; font-size: 13px; letter-spacing: 2px; }
+      .h { fill: #e6edf3; font-size: 17px; font-weight: 600; }
+      .s { fill: #8b9bb0; font-size: 13px; }
+      .pulse { animation: p 2.4s ease-in-out infinite; transform-origin: 1070px 110px; }
+      @keyframes p { 0%,100% { opacity: .25; } 50% { opacity: .7; } }
+    </style>
+  </defs>
+
+  <rect y="55" width="1200" height="195" rx="14" fill="#0b1220"/>
+
+  <path d="M60 110 H1070" stroke="url(#line)" stroke-width="3" fill="none"/>
+
+  <circle cx="1070" cy="110" r="16" fill="#7ee787" class="pulse"/>
+  <g>
+    <circle cx="60" cy="110" r="8" fill="#0b1220" stroke="#4f6a91" stroke-width="3"/>
+    <circle cx="370" cy="110" r="8" fill="#0b1220" stroke="#5a7fa3" stroke-width="3"/>
+    <circle cx="680" cy="110" r="8" fill="#0b1220" stroke="#6aa59a" stroke-width="3"/>
+    <circle cx="1070" cy="110" r="8" fill="#7ee787"/>
+  </g>
+
+  <g class="sans">
+    <text x="40" y="152" class="yr">2017</text>
+    <text x="40" y="178" class="h">Aarhus Tech</text>
+    <text x="40" y="200" class="s">IT Infrastructure</text>
+
+    <text x="350" y="152" class="yr">2018</text>
+    <text x="350" y="178" class="h">Exsitec</text>
+    <text x="350" y="200" class="s">Fortinet, Hyper-V, Azure,</text>
+    <text x="350" y="218" class="s">retail chain networks end to end</text>
+
+    <text x="660" y="152" class="yr">2023</text>
+    <text x="660" y="178" class="h">InCommodities</text>
+    <text x="660" y="200" class="s">Platform Engineer,</text>
+    <text x="660" y="218" class="s">energy trading</text>
+
+    <text x="1160" y="152" class="yr" text-anchor="end">NOW</text>
+    <text x="1160" y="178" class="h" text-anchor="end">Full-stack ownership</text>
+    <text x="1160" y="200" class="s" text-anchor="end">network to applications,</text>
+    <text x="1160" y="218" class="s" text-anchor="end">multi-cloud</text>
+  </g>
+</svg>

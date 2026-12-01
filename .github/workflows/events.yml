@@ -1,0 +1,37 @@
+name: render events
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # daily, 05:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/scripts/render-events.ps1", ".github/workflows/events.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-events
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Render assets/events.svg
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ./.github/scripts/render-events.ps1 -User "${{ github.repository_owner }}"
+
+      - name: Commit if changed
+        run: |
+          if [ -z "$(git status --porcelain -- assets/events.svg)" ]; then exit 0; fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/events.svg
+          git commit -m "chore: refresh events.svg"
+          git push
