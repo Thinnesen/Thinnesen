@@ -13,7 +13,7 @@
   </defs>
   <rect width="1000" height="342" rx="14" fill="#0a0f1a" stroke="#263652"/>
   <circle cx="22" cy="20" r="5" fill="#ff5f56"/><circle cx="40" cy="20" r="5" fill="#ffbd2e"/><circle cx="58" cy="20" r="5" fill="#27c93f"/>
-  <text x="980" y="25" text-anchor="end" class="mono hd" font-size="12">updated 2026-12-07 16:58 UTC</text>
+  <text x="980" y="25" text-anchor="end" class="mono hd" font-size="12">updated 2026-12-08 16:41 UTC</text>
   <g class="mono">
     <text x="20" y="58" fill="#7ee787">$</text>
     <text x="40" y="58" class="v" clip-path="url(#typed)">kubectl get events -n github.com --watch</text>
@@ -25,49 +25,49 @@
       <text x="620" y="82" class="hd">MESSAGE</text>
     </g>
     <g opacity="0"><animate attributeName="opacity" to="1" begin="2.55s" dur="0.15s" fill="freeze"/>
-      <text x="20" y="110" class="age">4d</text>
+      <text x="20" y="110" class="age">5d</text>
       <text x="112" y="110" class="Normal">Normal</text>
       <text x="202" y="110" class="reason">PROpened</text>
       <text x="330" y="110" class="v">pr/chronicle</text>
       <text x="620" y="110" class="msg">2 pull requests opened</text>
     </g>
     <g opacity="0"><animate attributeName="opacity" to="1" begin="2.9s" dur="0.15s" fill="freeze"/>
-      <text x="20" y="138" class="age">4d</text>
+      <text x="20" y="138" class="age">5d</text>
       <text x="112" y="138" class="Normal">Normal</text>
       <text x="202" y="138" class="reason">Pushed</text>
       <text x="330" y="138" class="v">repo/chronicle</text>
       <text x="620" y="138" class="msg">3 pushes to main</text>
     </g>
     <g opacity="0"><animate attributeName="opacity" to="1" begin="3.25s" dur="0.15s" fill="freeze"/>
-      <text x="20" y="166" class="age">4d</text>
+      <text x="20" y="166" class="age">5d</text>
       <text x="112" y="166" class="Normal">Normal</text>
       <text x="202" y="166" class="reason">Pushed</text>
       <text x="330" y="166" class="v">repo/chronicle</text>
       <text x="620" y="166" class="msg">1 push to fix/controller-availability</text>
     </g>
     <g opacity="0"><animate attributeName="opacity" to="1" begin="3.6s" dur="0.15s" fill="freeze"/>
-      <text x="20" y="194" class="age">6d</text>
+      <text x="20" y="194" class="age">7d</text>
       <text x="112" y="194" class="Normal">Normal</text>
       <text x="202" y="194" class="reason">Pushed</text>
       <text x="330" y="194" class="v">repo/chronicle</text>
       <text x="620" y="194" class="msg">1 push to fix/fanout-size</text>
     </g>
     <g opacity="0"><animate attributeName="opacity" to="1" begin="3.95s" dur="0.15s" fill="freeze"/>
-      <text x="20" y="222" class="age">6d</text>
+      <text x="20" y="222" class="age">7d</text>
       <text x="112" y="222" class="Warning">Warning</text>
       <text x="202" y="222" class="reason">IssueOpened</text>
       <text x="330" y="222" class="v">issue/chronicle#98</text>
       <text x="620" y="222" class="msg">Add extension points before the new f…</text>
     </g>
     <g opacity="0"><animate attributeName="opacity" to="1" begin="4.3s" dur="0.15s" fill="freeze"/>
-      <text x="20" y="250" class="age">6d</text>
+      <text x="20" y="250" class="age">7d</text>
       <text x="112" y="250" class="Warning">Warning</text>
       <text x="202" y="250" class="reason">IssueOpened</text>
       <text x="330" y="250" class="v">issue/chronicle#97</text>
       <text x="620" y="250" class="msg">Record who started a run</text>
     </g>
     <g opacity="0"><animate attributeName="opacity" to="1" begin="4.65s" dur="0.15s" fill="freeze"/>
-      <text x="20" y="278" class="age">6d</text>
+      <text x="20" y="278" class="age">7d</text>
       <text x="112" y="278" class="Warning">Warning</text>
       <text x="202" y="278" class="reason">IssueOpened</text>
       <text x="330" y="278" class="v">issue/chronicle#96</text>
