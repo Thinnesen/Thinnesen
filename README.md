@@ -1,13 +1,3 @@
-<img src="./assets/banner.svg" alt="Magnus Thinnesen, platform engineer, infra and security. A postmortem slot machine spins through root causes and always lands on DNS." width="100%"/>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/magnusthinnesen"><img src="https://img.shields.io/badge/LinkedIn-magnusthinnesen-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
-
-Platform engineer at **InCommodities** (energy trading). Full-stack ownership: network, security, cloud infrastructure, endpoints, Kubernetes platform, CI/CD and applications on top.
-
-Previously ~5 years as an infrastructure consultant at **Exsitec**: firewalls, servers, Hyper-V/Azure, multi-site retail networks.
-
 ### Timeline
 
 <img src="./assets/arc.svg" alt="Timeline: Aarhus Tech 2017, Exsitec 2018, InCommodities 2023, now" width="100%"/>
