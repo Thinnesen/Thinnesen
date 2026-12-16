@@ -1,7 +1,3 @@
-### Timeline
-
-<img src="./assets/arc.svg" alt="Timeline: Aarhus Tech 2017, Exsitec 2018, InCommodities 2023, now" width="100%"/>
-
 ### Experience
 
 **Kubernetes**
